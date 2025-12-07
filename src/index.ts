@@ -2,6 +2,7 @@ import { greetUser } from '$utils/greet';
 
 window.Webflow ||= [];
 window.Webflow.push(() => {
-  const name = 'John Doe';
+  const name = 'John Doe Ta race Suce';
   greetUser(name);
+  console.log('Rocknrooooooll tg');
 });
